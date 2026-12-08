@@ -1,0 +1,135 @@
+{
+  "cascades": [
+    {
+      "count": 35,
+      "first_8": [
+        3,
+        4,
+        6,
+        7,
+        16,
+        31,
+        43,
+        79
+      ],
+      "harmonic_per_1e6": 1103895,
+      "limit": 3000,
+      "start": 3
+    },
+    {
+      "count": 32,
+      "first_8": [
+        4,
+        5,
+        6,
+        8,
+        13,
+        21,
+        25,
+        61
+      ],
+      "harmonic_per_1e6": 980216,
+      "limit": 3000,
+      "start": 4
+    },
+    {
+      "count": 37,
+      "first_8": [
+        5,
+        6,
+        7,
+        10,
+        12,
+        21,
+        22,
+        31
+      ],
+      "harmonic_per_1e6": 929301,
+      "limit": 3000,
+      "start": 5
+    },
+    {
+      "count": 32,
+      "first_8": [
+        7,
+        8,
+        9,
+        10,
+        16,
+        21,
+        36,
+        37
+      ],
+      "harmonic_per_1e6": 744406,
+      "limit": 3000,
+      "start": 7
+    },
+    {
+      "count": 31,
+      "first_8": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        44,
+        72
+      ],
+      "harmonic_per_1e6": 611982,
+      "limit": 3000,
+      "start": 10
+    },
+    {
+      "count": 31,
+      "first_8": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "harmonic_per_1e6": 505360,
+      "limit": 3000,
+      "start": 15
+    },
+    {
+      "count": 23,
+      "first_8": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "harmonic_per_1e6": 465498,
+      "limit": 3000,
+      "start": 20
+    },
+    {
+      "count": 26,
+      "first_8": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "harmonic_per_1e6": 422150,
+      "limit": 3000,
+      "start": 50
+    }
+  ],
+  "certificate_id": "C08",
+  "title": "Greedy IsGood cascades on [s..3000] across 8 starting thresholds",
+  "verified": true
+}

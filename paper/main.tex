@@ -1,0 +1,96 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=0.95in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+
+\title{\textbf{Intra-Dyadic \texorpdfstring{$3a = b + c$}{3a = b + c} Reduction, CRT Residue Locking, and Constructive Lean~4.36.0 Barriers for Erd\H{o}s Problem~\#12}}
+\author{Llu\'is Eriksson}
+\date{December 8, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Erd\H{o}s Problem~\#12 (Part~iii, \texttt{Erdos12.erdos\_12.parts.iii.R1.H2}) asks whether every set $A \subset \mathbb{N}$ avoiding distinct $a, b, c \in A$ with $b, c > a$ and $a \mid (b + c)$ has convergent reciprocal sum $\sum_{n \in A} 1/n < \infty$. We combine a constructive, \texttt{Init}-only Lean~4.36.0 formalization ($28$ theorems, zero \texttt{sorry}, zero \texttt{Classical.choice}, zero \texttt{Mathlib}) with an AST-pure exact-$\mathbb{Z}/\mathbb{Q}$ verification suite ($16$ SHA-256 certificates, $77/77$ \texttt{pytest} checks). First, we prove scale invariance $A \leftrightarrow d \cdot A$ (\texttt{isGood\_scale\_iff}) and sharp anchor harmonic ceilings: $1 \in A \implies |A| \le 2$ ($H \le 3/2$), while $2 \in A$ with $1 \notin A$ forces $|A \cap (2,\infty)| \le 2$ ($H \le 13/12$). Second, inside any dyadic block $[N, 2N)$, we prove the exact equivalence $a \mid (b+c) \iff b+c = 3a$ (\texttt{intra\_dyadic\_div\_iff\_three\_mul}), isolating contiguous upper-$2/3$ dyadic blocks $[L, 2N-1]$ ($3L \ge 4N-2$) of harmonic weight converging to $\ln(3/2) \approx 0.4055$ and upper-$1/3$ prefixes $[L, N]$ ($3L \ge 2N$). Third, mixed-integer optimization on $[3..30]$ attains $H = 1.04785$ (\texttt{[3,5,6,8,11,20,23,26]}), while greedy cascades on $[3..1000]$ reach $H \approx 1.09883$ ($26$ elements) by locking every element $n \ge 31$ into $7 \pmod{12}$ while surviving CRT residue density across $10$ primes decays to $25{,}920/86{,}822{,}723$. Finally, we constructively verify an infinite $a_j \equiv 1 \pmod{a_i}$ shifted-Sylvester family in Lean's kernel alongside minimal falsification triples for primes, powers of $2$, squares, and $2^k + 1$.
+\end{abstract}
+
+\section{Introduction and Constructive Anchor Collapse}
+
+Let $A \subset \mathbb{Z}_{>0}$ be called \emph{good} (\texttt{IsGoodPred}) if no distinct $a, b, c \in A$ with $b, c > a$ satisfy $a \mid (b + c)$. A central bottleneck in resolving whether $\sum_{n \in A} 1/n < \infty$ (\texttt{Erdos12.erdos\_12.parts.iii.R1.H2}) is balancing high local density in dyadic intervals $[2^k, 2^{k+1})$ against cross-scale modular exclusions imposed by small elements of $A$.
+
+\begin{theorem}[Scale Invariance and Small-Anchor Ceilings]\label{thm:anchor}
+For every good set $A$ and integer $d \ge 1$, the scaled set $d \cdot A$ is good (\texttt{isGood\_scale\_iff}). Moreover:
+\begin{enumerate}
+\item If $1 \in A$, then $A$ contains at most one element $> 1$ (\texttt{one\_in\_good\_no\_pair}), giving $|A| \le 2$ and exact maximum $H([1,2]) = 3/2$.
+\item If $2 \in A$ and $1 \notin A$, at most one even and one odd element $> 2$ can lie in $A$ (\texttt{two\_\allowbreak in\_\allowbreak good\_\allowbreak no\_\allowbreak third\_\allowbreak above}), giving $|A| \le 3$ and exact maximum $H([2,3,4]) = 13/12$.
+\end{enumerate}
+\end{theorem}
+
+\section{Intra-Dyadic \texorpdfstring{$3a = b + c$}{3a = b + c} Reduction and Upper-Block Families}
+
+\begin{theorem}[Intra-Dyadic Equivalence]\label{thm:dyadic}
+For all $N \ge 1$ and $N \le a < b, c < 2N$, $a \mid (b + c) \iff b + c = 3a$ (\texttt{intra\_dyadic\_div\_iff\_three\_mul}). Consequently:
+\begin{enumerate}
+\item Any dyadic suffix $[L, 2N-1]$ satisfying $3L \ge 4N - 2$ is unconditionally good (\texttt{upper\_\allowbreak third\_\allowbreak dyadic\_\allowbreak isGood}), achieving density $\ge 2/3$ and harmonic weight $\sum_{n=L}^{2N-1} 1/n \to \ln(3/2)$.
+\item Any interval prefix $[L, N]$ satisfying $3L \ge 2N$ is unconditionally good (\texttt{upper\_\allowbreak third\_\allowbreak prefix\_\allowbreak isGood}), achieving density $\ge 1/3$.
+\end{enumerate}
+\end{theorem}
+
+Whereas any dyadic block $[N, 2N-1]$ is $100\%$ sum-free ($a+b \ge 2N$), the divisibility equation $b+c = 3a$ removes the lower third $[N, L-1]$ via exact affine $3$-tuples (\texttt{C15}). Across $N \in \{2..40\}$ (\texttt{C04}), all triples match $b+c = 3a$ identically.
+
+\section{CRT Residue Locking, Empirical Optima, and Infinite Witnesses}
+
+\begin{table}[htbp]
+\centering
+\caption{Exact MILP maxima, greedy CRT locking, and single-block benchmarks (\texttt{C01--C03}, \texttt{C07}, \texttt{C14}).}\label{tab:optima}
+\footnotesize
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+Scope & $|A|$ & Exact / Scaled $H(A)$ & Witness Structure \\
+\midrule
+Max Card $[1..8]$ & $4$ & $25/28$ ($0.89286$) & $\{3, 4, 6, 7\}$ (\texttt{C01}) \\
+Max Card $[1..16]$ & $6$ & $93/176$ ($0.52841$) & $\{8, 10, 11, 12, 15, 16\}$ (\texttt{C01}) \\
+Max Card $[1..24]$ & $9$ & $0.45773$ & $\{16, 17, 18, 19, 20, 21, 22, 23, 24\}$ (\texttt{C01}) \\
+Max Card $[1..28]$ & $10$ & $0.44916$ & $\{18, \dots, 25, 27, 28\}$ (\texttt{C01}) \\
+Max Harm $[3..30]$ & $8$ & $1.04785$ & $\{3, 5, 6, 8, 11, 20, 23, 26\}$ (\texttt{C03}) \\
+Greedy $[3..1000]$ & $26$ & $1.09883$ & Tail $\ge 31$ locked $\equiv 7 \pmod{12}$ (\texttt{C07}) \\
+Greedy $[3..3000]$ & $35$ & $1.10390$ & Surviving $\{0,1,2,3\} \pmod 7$ (\texttt{C08}) \\
+Dyadic $[341..511]$ & $171$ & $0.40693$ & Single block limit $\ln(3/2) \approx 0.40547$ (\texttt{C14}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each anchor $a \in A$ forbids complementary residue pairs $\{r, a-r\}$ and permits at most one multiple of $a$ above $a$ (\texttt{residue\_complement\_forbidden}, \texttt{zero\_residue\_pair\_forbidden}). Thus $m$ pairwise coprime primes $p_1, \dots, p_m$ reduce surviving density by $\prod_{i=1}^m \frac{p_i - 1}{2p_i}$, collapsing to $25{,}920/86{,}822{,}723$ across the first ten odd primes (\texttt{C12}). Constructively, the shifted-Sylvester recursion $a_0 = 3$, $a_{n+1} = 1 + \prod_{i \le n} a_i$ (\texttt{C09}) ensures $a_j + a_k \equiv 2 \not\equiv 0 \pmod{a_i}$ (\texttt{sylSeq\_infinite\_isGood}), while odd primes ($\{3,5,7\}$), powers of $2$ ($\{2,4,8\}$), squares ($\{4,36,64\}$), and $2^k+1$ all fail (\texttt{C11}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_harmonic_caps_and_optima.png}
+\caption{Prefix density vs upper-third floor $1/3$ (left) and exact MILP harmonic optima on $[3..N]$ against small-anchor ceilings $3/2$ and $13/12$ (right).}\label{fig:fig1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig2_crt_collapse_and_dyadic_shells.png}
+\caption{Multi-modulus coprime CRT surviving density decay across 10 odd primes (left) and dyadic shell weights $[2^k, 2^{k+1}-1]$ of greedy $[3..2047]$ (right).}\label{fig:fig2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_cascades_and_weighted_ap.png}
+\caption{Greedy $[s..3000]$ harmonic sum vs starting threshold (left) and sum-free vs weighted-$3a$ dyadic block sizes (right).}\label{fig:fig3}
+\end{figure}
+
+\section{Formal Audit}
+
+All $28$ theorems in \texttt{Erdos12Divisibility.\allowbreak lean} compile in Lean~4.36.0 (\texttt{-DwarningAsError=true}) with zero \texttt{sorry}, zero \texttt{Classical.choice}, and zero \texttt{Mathlib}, alongside $16/16$ AST-pure exact-$\mathbb{Z}/\mathbb{Q}$ SHA-256 certificates ($0$ floats, $0$ \texttt{ast.Div}) and $77/77$ passing \texttt{pytest} checks.
+
+\end{document}

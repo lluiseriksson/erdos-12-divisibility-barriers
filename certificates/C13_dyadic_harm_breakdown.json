@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "block_harmonic_per_1e6": 333333,
+      "count": 1,
+      "interval": [
+        2,
+        3
+      ],
+      "k": 1
+    },
+    {
+      "block_harmonic_per_1e6": 559523,
+      "count": 3,
+      "interval": [
+        4,
+        7
+      ],
+      "k": 2
+    },
+    {
+      "block_harmonic_per_1e6": 0,
+      "count": 0,
+      "interval": [
+        8,
+        15
+      ],
+      "k": 3
+    },
+    {
+      "block_harmonic_per_1e6": 94758,
+      "count": 2,
+      "interval": [
+        16,
+        31
+      ],
+      "k": 4
+    },
+    {
+      "block_harmonic_per_1e6": 23255,
+      "count": 1,
+      "interval": [
+        32,
+        63
+      ],
+      "k": 5
+    },
+    {
+      "block_harmonic_per_1e6": 40216,
+      "count": 4,
+      "interval": [
+        64,
+        127
+      ],
+      "k": 6
+    },
+    {
+      "block_harmonic_per_1e6": 19948,
+      "count": 4,
+      "interval": [
+        128,
+        255
+      ],
+      "k": 7
+    },
+    {
+      "block_harmonic_per_1e6": 24098,
+      "count": 9,
+      "interval": [
+        256,
+        511
+      ],
+      "k": 8
+    },
+    {
+      "block_harmonic_per_1e6": 3697,
+      "count": 2,
+      "interval": [
+        512,
+        1023
+      ],
+      "k": 9
+    },
+    {
+      "block_harmonic_per_1e6": 2493,
+      "count": 3,
+      "interval": [
+        1024,
+        2047
+      ],
+      "k": 10
+    }
+  ],
+  "certificate_id": "C13",
+  "title": "Dyadic shell harmonic profile of greedy [3..2047] across [2^k, 2^{k+1}-1] (k=1..10)",
+  "verified": true
+}

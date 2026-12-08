@@ -1,0 +1,25 @@
+{
+  "certificate_id": "C11",
+  "odd_primes_triple": [
+    3,
+    5,
+    7
+  ],
+  "pow2_plus_1_minimal_triple": [
+    3,
+    9,
+    33
+  ],
+  "pow2_triple": [
+    2,
+    4,
+    8
+  ],
+  "squares_triple": [
+    4,
+    36,
+    64
+  ],
+  "title": "Explicit minimal falsification triples for primes, 2^k, squares, and 2^k+1",
+  "verified": true
+}

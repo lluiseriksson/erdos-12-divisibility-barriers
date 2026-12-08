@@ -1,0 +1,17 @@
+{
+  "anchor_1_cap_witness": [
+    1,
+    2
+  ],
+  "anchor_1_max_harmonic": "3/2",
+  "anchor_2_cap_witness": [
+    2,
+    3,
+    4
+  ],
+  "anchor_2_max_harmonic": "13/12",
+  "certificate_id": "C02",
+  "exhaustively_checked_up_to": 26,
+  "title": "Exact anchor collapse theorems: 1 in A => |A|<=2 (H<=3/2) and 2 in A => |A|<=3 (H<=13/12)",
+  "verified": true
+}

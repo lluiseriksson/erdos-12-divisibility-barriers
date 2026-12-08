@@ -1,0 +1,87 @@
+{
+  "ast_zero_float_enforced": true,
+  "certificate_count": 16,
+  "certificates": {
+    "C01_cardinality_optima.json": {
+      "certificate_id": "C01",
+      "sha256": "cba4376e3c3721f5a2a72262c5050dc1ff27261f05126092803374404e74b740",
+      "verified": true
+    },
+    "C02_small_anchor_caps.json": {
+      "certificate_id": "C02",
+      "sha256": "0f80cf4a4b99fcbdc0045ea0ab3cb4bcd28b3db314c419e53316a72b160164ac",
+      "verified": true
+    },
+    "C03_harmonic_records_ge3.json": {
+      "certificate_id": "C03",
+      "sha256": "361e1102d70fc12bf22a0317585427ad359cd1414f12b9541902376b7d436c22",
+      "verified": true
+    },
+    "C04_intra_dyadic_reduction.json": {
+      "certificate_id": "C04",
+      "sha256": "99aacc70af57a43c36cc3de76470265bfad626b3c2e9400c69eaa2ee407edd7a",
+      "verified": true
+    },
+    "C05_upper_third_intervals.json": {
+      "certificate_id": "C05",
+      "sha256": "aa1debd8dbdcf05c82b780d0d3cbbb6c5eb67a3153c34c18922a2ebec8804210",
+      "verified": true
+    },
+    "C06_scale_invariance.json": {
+      "certificate_id": "C06",
+      "sha256": "e943377db6ea26c7be1060cf3d591eea315cb46679a023475f2dba0447a445f4",
+      "verified": true
+    },
+    "C07_crt_residue_locking.json": {
+      "certificate_id": "C07",
+      "sha256": "8fa1538aca9c0be74d7f9a326d0ea7a17592f0e97c114bfe2277d907ee941a40",
+      "verified": true
+    },
+    "C08_multi_start_cascades.json": {
+      "certificate_id": "C08",
+      "sha256": "d5c5749a74ec6fc77ba7642c9da0a83efe432c7b0ec27667180cf8dffb3792c9",
+      "verified": true
+    },
+    "C09_sylvester_infinite.json": {
+      "certificate_id": "C09",
+      "sha256": "757401b1ad94884741f4cdc9dc139ace94325208c77b4a4adf5b572e0c93cf1c",
+      "verified": true
+    },
+    "C10_factorial_plus_one.json": {
+      "certificate_id": "C10",
+      "sha256": "b66d07b40e948667c3fbca78f30fda0ef41b398514033d45e17ad13374f01ebd",
+      "verified": true
+    },
+    "C11_family_falsifications.json": {
+      "certificate_id": "C11",
+      "sha256": "de2e1b089d3a8711cf056871b61a0b0a7f3266e1b4a4e87495250960adb10a50",
+      "verified": true
+    },
+    "C12_coprime_crt_decay.json": {
+      "certificate_id": "C12",
+      "sha256": "b80bc3fdba861a29c85720f07d492f095ace61f120c0f8006fe7e3e5809b182b",
+      "verified": true
+    },
+    "C13_dyadic_harm_breakdown.json": {
+      "certificate_id": "C13",
+      "sha256": "f21ff3e20ee6909519f7d3ac78d4bc728afcdce3e9bd2f87fb83d2d280143f84",
+      "verified": true
+    },
+    "C14_isolated_dyadic_blocks.json": {
+      "certificate_id": "C14",
+      "sha256": "c88459b44a6b3c0ab2508eb0aa3ba7556b8c32414b04563361fd8a456e6a84ea",
+      "verified": true
+    },
+    "C15_weighted_ap_bridge.json": {
+      "certificate_id": "C15",
+      "sha256": "8b4c7ee476c6a8e6d5c10ebb89904e8931019bd45f59f20d46546243dbd5ea9a",
+      "verified": true
+    },
+    "C16_rigidity_ast_purity.json": {
+      "certificate_id": "C16",
+      "sha256": "95aaa198b7af1809e451f6fac3e76cc4613c93fcd9756d4365a3cd5b3eb07ccb",
+      "verified": true
+    }
+  },
+  "project": "erdos-12-divisibility-barriers"
+}

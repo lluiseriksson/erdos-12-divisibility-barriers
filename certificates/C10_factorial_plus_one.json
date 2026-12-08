@@ -1,0 +1,19 @@
+{
+  "certificate_id": "C10",
+  "count": 11,
+  "terms": [
+    3,
+    7,
+    25,
+    121,
+    721,
+    5041,
+    40321,
+    362881,
+    3628801,
+    39916801,
+    479001601
+  ],
+  "title": "Factorial-plus-one IsGood family {k!+1 : k=2..12} with universal mod-3 invariance",
+  "verified": true
+}

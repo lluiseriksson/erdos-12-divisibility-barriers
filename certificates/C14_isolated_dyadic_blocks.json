@@ -1,0 +1,43 @@
+{
+  "blocks": [
+    {
+      "L": 10,
+      "N": 8,
+      "count": 6,
+      "harmonic_per_1e6": 489260
+    },
+    {
+      "L": 21,
+      "N": 16,
+      "count": 11,
+      "harmonic_per_1e6": 429505
+    },
+    {
+      "L": 42,
+      "N": 32,
+      "count": 22,
+      "harmonic_per_1e6": 425332
+    },
+    {
+      "L": 85,
+      "N": 64,
+      "count": 43,
+      "harmonic_per_1e6": 411361
+    },
+    {
+      "L": 170,
+      "N": 128,
+      "count": 86,
+      "harmonic_per_1e6": 410368
+    },
+    {
+      "L": 341,
+      "N": 256,
+      "count": 171,
+      "harmonic_per_1e6": 406932
+    }
+  ],
+  "certificate_id": "C14",
+  "title": "Single dyadic block upper-third harmonic sum converging toward ln(3/2) ~ 0.405465",
+  "verified": true
+}

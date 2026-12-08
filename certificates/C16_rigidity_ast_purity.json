@@ -1,0 +1,25 @@
+{
+  "ast_banned_imports": [],
+  "ast_div_count": 0,
+  "ast_float_count": 0,
+  "certificate_id": "C16",
+  "rigidity": {
+    "Dyadic_20_39": {
+      "blocked": 6,
+      "maximal_for_inclusion": true,
+      "tested": 6
+    },
+    "N30_harm8": {
+      "blocked": 20,
+      "maximal_for_inclusion": true,
+      "tested": 20
+    },
+    "N8_card4": {
+      "blocked": 4,
+      "maximal_for_inclusion": true,
+      "tested": 4
+    }
+  },
+  "title": "Inclusion-maximality perturbation rigidity and AST zero-float / zero-div self-certification",
+  "verified": true
+}

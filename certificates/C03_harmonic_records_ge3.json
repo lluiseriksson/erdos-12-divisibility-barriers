@@ -1,0 +1,77 @@
+{
+  "certificate_id": "C03",
+  "records": [
+    {
+      "N": 10,
+      "harmonic_per_1e6": 892857,
+      "harmonic_sum": "25/28",
+      "size": 4,
+      "witness": [
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "N": 15,
+      "harmonic_per_1e6": 915909,
+      "harmonic_sum": "403/440",
+      "size": 5,
+      "witness": [
+        3,
+        5,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "N": 20,
+      "harmonic_per_1e6": 965909,
+      "harmonic_sum": "85/88",
+      "size": 6,
+      "witness": [
+        3,
+        5,
+        6,
+        8,
+        11,
+        20
+      ]
+    },
+    {
+      "N": 25,
+      "harmonic_per_1e6": 1009387,
+      "harmonic_sum": "2043/2024",
+      "size": 7,
+      "witness": [
+        3,
+        5,
+        6,
+        8,
+        11,
+        20,
+        23
+      ]
+    },
+    {
+      "N": 30,
+      "harmonic_per_1e6": 1047848,
+      "harmonic_sum": "27571/26312",
+      "size": 8,
+      "witness": [
+        3,
+        5,
+        6,
+        8,
+        11,
+        20,
+        23,
+        26
+      ]
+    }
+  ],
+  "title": "Exact MILP maximum harmonic sum witnesses on [3..N] (N=10..30)",
+  "verified": true
+}

@@ -1,0 +1,43 @@
+{
+  "certificate_id": "C15",
+  "comparisons": [
+    {
+      "N": 6,
+      "forbidden_3a_triples_count": 3,
+      "sum_free_max_on_dyadic": 6,
+      "upper_third_isGood_size": 4
+    },
+    {
+      "N": 8,
+      "forbidden_3a_triples_count": 5,
+      "sum_free_max_on_dyadic": 8,
+      "upper_third_isGood_size": 6
+    },
+    {
+      "N": 10,
+      "forbidden_3a_triples_count": 8,
+      "sum_free_max_on_dyadic": 10,
+      "upper_third_isGood_size": 7
+    },
+    {
+      "N": 12,
+      "forbidden_3a_triples_count": 12,
+      "sum_free_max_on_dyadic": 12,
+      "upper_third_isGood_size": 8
+    },
+    {
+      "N": 16,
+      "forbidden_3a_triples_count": 21,
+      "sum_free_max_on_dyadic": 16,
+      "upper_third_isGood_size": 11
+    },
+    {
+      "N": 20,
+      "forbidden_3a_triples_count": 33,
+      "sum_free_max_on_dyadic": 20,
+      "upper_third_isGood_size": 14
+    }
+  ],
+  "title": "Dyadic sum-free (100% density) vs weighted-3a divisibility obstruction (upper 2/3 block)",
+  "verified": true
+}

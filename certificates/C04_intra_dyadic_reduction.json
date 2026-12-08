@@ -1,0 +1,11 @@
+{
+  "N_range": [
+    2,
+    40
+  ],
+  "certificate_id": "C04",
+  "divisibility_hits": 1841,
+  "title": "Exhaustive intra-dyadic reduction verification a | (b+c) <=> b+c=3a across N=2..40",
+  "triples_checked": 101270,
+  "verified": true
+}

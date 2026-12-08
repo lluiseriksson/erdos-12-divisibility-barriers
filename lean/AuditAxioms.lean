@@ -1,0 +1,30 @@
+import Erdos12Divisibility
+
+#print axioms Erdos12Divisibility.isGood_mono
+#print axioms Erdos12Divisibility.scale_div_iff
+#print axioms Erdos12Divisibility.nat_lt_of_mul_lt_left
+#print axioms Erdos12Divisibility.nat_eq_of_mul_eq_left
+#print axioms Erdos12Divisibility.isGood_scale_iff
+#print axioms Erdos12Divisibility.one_in_good_no_pair
+#print axioms Erdos12Divisibility.two_in_good_same_parity_eq
+#print axioms Erdos12Divisibility.two_in_good_no_third_above
+#print axioms Erdos12Divisibility.intra_dyadic_div_iff_three_mul
+#print axioms Erdos12Divisibility.upper_third_dyadic_isGood
+#print axioms Erdos12Divisibility.upper_third_prefix_isGood
+#print axioms Erdos12Divisibility.residue_complement_forbidden
+#print axioms Erdos12Divisibility.zero_residue_pair_forbidden
+#print axioms Erdos12Divisibility.mod_one_sequence_isGood
+#print axioms Erdos12Divisibility.sylSeq_ge_3
+#print axioms Erdos12Divisibility.sylSeq_dvd_prodUpTo
+#print axioms Erdos12Divisibility.sylSeq_mod_one
+#print axioms Erdos12Divisibility.sylSeq_infinite_isGood
+#print axioms Erdos12Divisibility.n8_card4_witness
+#print axioms Erdos12Divisibility.n12_card5_witness
+#print axioms Erdos12Divisibility.n16_card6_witness
+#print axioms Erdos12Divisibility.n20_card7_witness
+#print axioms Erdos12Divisibility.n24_card9_witness
+#print axioms Erdos12Divisibility.n28_card10_witness
+#print axioms Erdos12Divisibility.n30_harm8_witness
+#print axioms Erdos12Divisibility.dyadic_20_39_14_witness
+#print axioms Erdos12Divisibility.dyadic_30_59_20_witness
+#print axioms Erdos12Divisibility.greedy_1000_crt_26_witness

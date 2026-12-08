@@ -1,0 +1,14 @@
+{
+  "certificate_id": "C09",
+  "harmonic_per_1e6": 666666,
+  "terms": [
+    3,
+    4,
+    13,
+    157,
+    24493,
+    599882557
+  ],
+  "title": "Shifted Sylvester infinite IsGood sequence sylSeq(0..5) with exact remainder-2 proof",
+  "verified": true
+}

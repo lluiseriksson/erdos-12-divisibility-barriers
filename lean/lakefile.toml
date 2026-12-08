@@ -1,0 +1,6 @@
+name = "erdos12_divisibility"
+defaultTargets = ["Erdos12Divisibility"]
+
+[[lean_lib]]
+name = "Erdos12Divisibility"
+roots = ["Erdos12Divisibility"]

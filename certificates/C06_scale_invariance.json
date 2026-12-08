@@ -1,0 +1,101 @@
+{
+  "base": [
+    3,
+    5,
+    6,
+    8,
+    11,
+    20,
+    23,
+    26
+  ],
+  "certificate_id": "C06",
+  "scales_verified": [
+    {
+      "harmonic_sum": "27571/52624",
+      "scale_d": 2,
+      "scaled_witness": [
+        6,
+        10,
+        12,
+        16,
+        22,
+        40,
+        46,
+        52
+      ]
+    },
+    {
+      "harmonic_sum": "27571/78936",
+      "scale_d": 3,
+      "scaled_witness": [
+        9,
+        15,
+        18,
+        24,
+        33,
+        60,
+        69,
+        78
+      ]
+    },
+    {
+      "harmonic_sum": "27571/131560",
+      "scale_d": 5,
+      "scaled_witness": [
+        15,
+        25,
+        30,
+        40,
+        55,
+        100,
+        115,
+        130
+      ]
+    },
+    {
+      "harmonic_sum": "27571/184184",
+      "scale_d": 7,
+      "scaled_witness": [
+        21,
+        35,
+        42,
+        56,
+        77,
+        140,
+        161,
+        182
+      ]
+    },
+    {
+      "harmonic_sum": "27571/289432",
+      "scale_d": 11,
+      "scaled_witness": [
+        33,
+        55,
+        66,
+        88,
+        121,
+        220,
+        253,
+        286
+      ]
+    },
+    {
+      "harmonic_sum": "27571/342056",
+      "scale_d": 13,
+      "scaled_witness": [
+        39,
+        65,
+        78,
+        104,
+        143,
+        260,
+        299,
+        338
+      ]
+    }
+  ],
+  "title": "Exact scale invariance IsGood(d * A) <=> IsGood(A)",
+  "verified": true
+}

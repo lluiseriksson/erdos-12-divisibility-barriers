@@ -1,0 +1,72 @@
+{
+  "certificate_id": "C05",
+  "dyadic_count": 42,
+  "dyadic_samples": [
+    {
+      "L": 5,
+      "N": 4,
+      "density_fraction": "3/4",
+      "harmonic_per_1e6": 509523,
+      "size": 3
+    },
+    {
+      "L": 12,
+      "N": 9,
+      "density_fraction": "2/3",
+      "harmonic_per_1e6": 419675,
+      "size": 6
+    },
+    {
+      "L": 18,
+      "N": 14,
+      "density_fraction": "5/7",
+      "harmonic_per_1e6": 451904,
+      "size": 10
+    },
+    {
+      "L": 25,
+      "N": 19,
+      "density_fraction": "13/19",
+      "harmonic_per_1e6": 425628,
+      "size": 13
+    },
+    {
+      "L": 32,
+      "N": 24,
+      "density_fraction": "2/3",
+      "harmonic_per_1e6": 410718,
+      "size": 16
+    },
+    {
+      "L": 38,
+      "N": 29,
+      "density_fraction": "20/29",
+      "harmonic_per_1e6": 427426,
+      "size": 20
+    },
+    {
+      "L": 45,
+      "N": 34,
+      "density_fraction": "23/34",
+      "harmonic_per_1e6": 416626,
+      "size": 23
+    },
+    {
+      "L": 52,
+      "N": 39,
+      "density_fraction": "2/3",
+      "harmonic_per_1e6": 408687,
+      "size": 26
+    },
+    {
+      "L": 58,
+      "N": 44,
+      "density_fraction": "15/22",
+      "harmonic_per_1e6": 419846,
+      "size": 30
+    }
+  ],
+  "prefix_count": 57,
+  "title": "Constructive upper-third dyadic [L, 2N-1] (N=4..45) and prefix [L, N] (N=4..60) IsGood certificates",
+  "verified": true
+}
